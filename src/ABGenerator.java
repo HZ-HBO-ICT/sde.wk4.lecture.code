@@ -9,5 +9,7 @@ public class ABGenerator extends TokenSequenceGenerator {
 
     @Override
     public TokenSequence generatorTokenSequence()
-    {}
+    {
+        return null;
+    }
 }

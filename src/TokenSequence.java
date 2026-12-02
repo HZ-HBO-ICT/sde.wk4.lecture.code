@@ -1,20 +1,27 @@
 import java.util.ArrayList;
 import java.util.Iterator;
 
-public class TokenSequence<T> implements Iterable<T> {
-    @Override
-    public Iterator<T> iterator() {
-        return this._tokens.iterator();
-    }
+public class TokenSequence<T> {
 
     private ArrayList<T> _tokens;
+    private Iterator<T> _iterator;
 
 
     public TokenSequence() {
         this._tokens = new ArrayList<>();
     }
 
+    public T next() {
+        if(this._iterator.hasNext())
+            return this._iterator.next();
+
+        return null;
+    }
+
     public void add(T token) {
-        _tokens.add(token);
+        this._tokens.add(token);
+
+        //avoid concurrency problem (reading while adding)
+        this._iterator =  this._tokens.iterator();
     }
 }

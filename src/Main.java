@@ -10,9 +10,8 @@ public class Main {
 
         TokenSequence tokens = factory.generatorTokenSequence();
 
-        for(Integer token: tokens) {}
-        for9(int i = 0; i < 10; i++) {
-            int token = tokens.();
+        for(int i = 0; i < 10; i++) {
+            int token = (int) tokens.next();
 
             System.out.println(token);
         }
