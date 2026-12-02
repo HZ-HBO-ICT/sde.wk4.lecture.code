@@ -1,3 +1,7 @@
+package factories;
+
+import products.*;
+
 public class AlphaBetGenerator extends TokenSequenceGenerator<String> {
 
     public AlphaBetGenerator() {

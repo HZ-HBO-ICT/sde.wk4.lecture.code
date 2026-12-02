@@ -1,3 +1,7 @@
+package factories;
+
+import products.*;
+
 public class AOneToTenTokenGenerator extends TokenSequenceGenerator {
 
     public AOneToTenTokenGenerator() {

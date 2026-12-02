@@ -1,3 +1,7 @@
+package factories;
+
+import products.*;
+
 public class FibNumGenerator extends TokenSequenceGenerator {
 
     public FibNumGenerator() {

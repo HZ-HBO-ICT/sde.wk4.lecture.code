@@ -1,3 +1,5 @@
+package products;
+
 import java.util.ArrayList;
 
 public class NumberTokenSequence extends TokenSequence<Integer> {
