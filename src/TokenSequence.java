@@ -1,15 +1,10 @@
 import java.util.ArrayList;
 import java.util.Iterator;
 
-public class TokenSequence<T> {
+public abstract class TokenSequence<T> {
 
-    private ArrayList<T> _tokens;
+    protected ArrayList<T> _tokens;
     private Iterator<T> _iterator;
-
-
-    public TokenSequence() {
-        this._tokens = new ArrayList<>();
-    }
 
     public T next() {
         if(this._iterator.hasNext())
