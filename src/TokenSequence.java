@@ -21,7 +21,8 @@ public class TokenSequence<T> {
     public void add(T token) {
         this._tokens.add(token);
 
-        //avoid concurrency problem (reading while adding)
+        // avoid concurrency problem (reading while adding)
+        // enforce that new iterator is generated after adding
         this._iterator =  this._tokens.iterator();
     }
 }
