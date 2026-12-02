@@ -1,6 +1,6 @@
-public abstract class TokenSequenceGenerator {
+public abstract class TokenSequenceGenerator<T> {
 
-    protected TokenSequence product;
+    protected TokenSequence<T> product;
 
-    public abstract TokenSequence generatorTokenSequence();
+    public abstract TokenSequence<T> generatorTokenSequence();
 }
